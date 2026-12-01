@@ -11,6 +11,7 @@ on:
       - 'tsconfig.json'
       - 'playwright.config.ts'
       - 'eslint.config.js'
+      - 'renovate.json'
       - '.github/workflows/devRun.yml'
 
 permissions:
