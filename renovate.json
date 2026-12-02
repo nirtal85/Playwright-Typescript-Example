@@ -14,7 +14,7 @@
 		"enabled": true
 	},
 	"internalChecksFilter": "strict",
-	"prCreation": "not-pending",
+	"prCreation": "immediate",
 	"packageRules": [
 		{
 			"matchDatasources": ["npm"],
