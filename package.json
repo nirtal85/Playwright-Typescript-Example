@@ -9,7 +9,7 @@
 		"@playwright/test": "1.66.1",
 		"@types/node": "26.6.12",
 		"@types/ssh2-sftp-client": "9.0.6",
-		"@visual-regression-tracker/agent-playwright": "6.0.0",
+		"@visual-regression-tracker/agent-playwright": "6.0.1",
 		"@visual-regression-tracker/sdk-js": "6.0.0",
 		"allure": "3.34.1",
 		"allure-js-commons": "3.17.0",
