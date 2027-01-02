@@ -212,8 +212,8 @@ importers:
         specifier: 9.0.6
         version: 9.0.6
       '@visual-regression-tracker/agent-playwright':
-        specifier: 6.0.0
-        version: 6.0.0(debug@4.4.3)
+        specifier: 6.0.1
+        version: 6.0.1(debug@4.4.3)
       '@visual-regression-tracker/sdk-js':
         specifier: 6.0.0
         version: 6.0.0(debug@4.4.3)
@@ -688,13 +688,9 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@visual-regression-tracker/agent-playwright@6.0.0':
-    resolution: {integrity: sha512-a2liNhXa4Pvl2GyLqJ6H6zyAAqVz6P1faXlBf9vM35fyMEYej0cMfMvY4z1jBNcPAX6OKysmInVkAghNPZhYIg==}
+  '@visual-regression-tracker/agent-playwright@6.0.1':
+    resolution: {integrity: sha512-p4WIuTL4SO5tG3yv4AeeDQyAwCyaFtuKGFeXh38YAUsVXEZLQVqgtC6pu0+8wOF0EimLc6UopixO1dSUN90upg==}
     engines: {node: '>=26'}
-
-  '@visual-regression-tracker/sdk-js@5.9.0':
-    resolution: {integrity: sha512-iSb4xiNCLe5ONY83IZmmSnvNua3/N/xqtX+kMbi05rxCxEZHaQZ2vJ+T5F+mKmoLNUhduaxc5LnEpZ3+M85mZw==}
-    engines: {node: '>=18'}
 
   '@visual-regression-tracker/sdk-js@6.0.0':
     resolution: {integrity: sha512-aEK09cDFWFbbng8aoyUQGlJSQ5UFHCy7OJ1y00OeL8B2LIuxrdEibgRGBLSKa337E5KAvdHVbeOVgODLfMbskg==}
@@ -2059,17 +2055,9 @@ snapshots:
   '@typescript/typescript-win32-x64@7.1.2':
     optional: true
 
-  '@visual-regression-tracker/agent-playwright@6.0.0(debug@4.4.3)':
+  '@visual-regression-tracker/agent-playwright@6.0.1(debug@4.4.3)':
     dependencies:
-      '@visual-regression-tracker/sdk-js': 5.9.0(debug@4.4.3)
-    transitivePeerDependencies:
-      - debug
-      - supports-color
-
-  '@visual-regression-tracker/sdk-js@5.9.0(debug@4.4.3)':
-    dependencies:
-      axios: 1.23.0(debug@4.4.3)
-      form-data: 4.0.6
+      '@visual-regression-tracker/sdk-js': 6.0.0(debug@4.4.3)
     transitivePeerDependencies:
       - debug
       - supports-color
